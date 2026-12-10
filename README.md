@@ -53,6 +53,8 @@ agentcoder serve --open
 
 Open http://127.0.0.1:8765, click a sample BRD, and press **Start building**.
 
+To try an analytics use case end to end, pick the **Monthly Revenue & Customer Analytics** sample, then test the tool the agents deliver with [examples/data/orders_sample.csv](examples/data/orders_sample.csv). The correct results are listed in [examples/data/README.md](examples/data/README.md).
+
 - No model yet? Open **Settings** and pick **Demo**. It runs a scripted, offline team so you can see the whole flow in about a minute.
 - **Ollama** (local and free): install it from [ollama.com](https://ollama.com). In **Settings → Ollama** you see every model installed on your machine; click one to use it, or type a name such as `qwen2.5-coder:7b` and press **Install** to download it with a progress bar.
 - **Cloud models:** choose OpenAI, Anthropic, Gemini or Grok in **Settings**, paste an API key, and press **Test connection**. Keys are stored only on your machine (`~/.agentcoder/secrets.json`) and are never sent back to the browser. Environment variables work too: `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `XAI_API_KEY`.

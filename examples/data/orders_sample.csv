@@ -1,0 +1,584 @@
+order_id,order_date,customer_id,region,category,product,quantity,unit_price,discount,status
+SO-10040,2026-09-01,C-0008,East,Electronics,Wireless Mouse,2,24.99,0.10,completed
+SO-10042,2026-09-01,C-0034,South,Sports,Water Bottle,1,14.99,,completed
+SO-10070,2026-09-01,C-0046,South,Sports,Water Bottle,2,14.99,,completed
+SO-10006,2026-09-02,C-0043,South,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-10016,2026-09-03,C-0006,West,Home & Kitchen,Coffee Grinder,2,59.90,0.15,completed
+SO-10016,2026-09-03,C-0006,West,Home & Kitchen,Chef Knife,3,89.00,0.10,completed
+SO-10052,2026-09-03,C-0027,West,Books,Data Analysis Handbook,2,39.00,,completed
+SO-10052,2026-09-03,C-0027,West,Books,Kids Atlas,1,19.50,0.15,completed
+SO-10056,2026-09-03,C-0042,West,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10056,2026-09-03,C-0042,West,Sports,Yoga Mat,1,29.50,0.05,completed
+SO-10030,2026-09-04,C-0005,South,Sports,Yoga Mat,1,29.50,,completed
+SO-10029,2026-09-05,C-0043,East,Electronics,4K Monitor,3,"1,299.00",0.10,completed
+SO-10048,2026-09-06,C-0052,West,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10024,2026-09-07,C-0056,West,Books,Data Analysis Handbook,1,39.00,0.05,cancelled
+SO-10036,2026-09-07,C-0044,South,Books,Kids Atlas,1,19.50,0.15,completed
+SO-10047,2026-09-08,C-0031,North,Home & Kitchen,Air Fryer,2,129.00,0.15,completed
+SO-10047,2026-09-08,C-0031,North,Books,Cookbook,1,24.00,,completed
+SO-10047,2026-09-08,C-0031,North,Electronics,Wireless Mouse,1,24.99,0.05,completed
+SO-10051,2026-09-08,C-0018,East,Electronics,USB-C Hub,1,49.00,,completed
+SO-10051,2026-09-08,C-0018,East,Books,Kids Atlas,1,19.50,,completed
+SO-10059,2026-09-08,C-0009,West,Home & Kitchen,Chef Knife,1,89.00,0.15,completed
+SO-10059,2026-09-08,C-0009,West,Sports,Yoga Mat,3,29.50,0.10,completed
+SO-10010,2026-09-09,C-0005,South,Sports,Yoga Mat,2,29.50,0.15,cancelled
+SO-10010,2026-09-09,C-0005,South,Books,Kids Atlas,1,19.50,0.05,cancelled
+SO-10011,2026-09-09,C-0009,South,Sports,Water Bottle,2,14.99,0.10,completed
+SO-10011,2026-09-09,C-0009,South,Books,Cookbook,1,24.00,,completed
+SO-10022,2026-09-09,C-0030,South,Books,Kids Atlas,1,19.50,,cancelled
+SO-10014,2026-09-10,C-0028,South,Sports,Water Bottle,3,14.99,,completed
+SO-10014,2026-09-10,C-0028,South,Electronics,Noise-Cancelling Headphones,3,199.00,0.15,completed
+SO-10014,2026-09-10,C-0028,South,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10031,2026-09-10,C-0011,West,Sports,Water Bottle,3,14.99,0.15,completed
+SO-10031,2026-09-10,C-0011,West,Electronics,Noise-Cancelling Headphones,1,199.00,0.15,completed
+SO-10031,2026-09-10,C-0011,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10018,2026-09-11,C-0002,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10046,2026-09-11,C-0006,South,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10055,2026-09-11,C-0043,West,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10055,2026-09-11,C-0043,West,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10057,2026-09-11,C-0049,West,Sports,Yoga Mat,1,29.50,0.05,completed
+SO-10057,2026-09-11,C-0049,West,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10041,2026-09-12,C-0047,East,Electronics,4K Monitor,1,"1,299.00",0.10,completed
+SO-10041,2026-09-12,C-0047,East,Sports,Yoga Mat,2,29.50,0.15,completed
+SO-10044,2026-09-13,C-0036,North,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10017,2026-09-14,C-0014,South,Sports,Running Shoes,2,119.00,0.10,completed
+SO-10017,2026-09-14,C-0014,South,Electronics,USB-C Hub,1,49.00,,completed
+SO-10062,2026-09-14,C-0043,East,Sports,Yoga Mat,2,29.50,0.05,completed
+SO-10062,2026-09-14,C-0043,East,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10062,2026-09-14,C-0043,East,Home & Kitchen,Chef Knife,3,89.00,,completed
+SO-10068,2026-09-14,C-0048,East,Sports,Running Shoes,1,119.00,,completed
+SO-10068,2026-09-14,C-0048,East,Electronics,USB-C Hub,1,49.00,,completed
+SO-10007,2026-09-15,C-0041,East,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10021,2026-09-15,C-0056,North,Electronics,Wireless Mouse,1,24.99,0.05,completed
+SO-10021,2026-09-15,C-0056,North,Electronics,USB-C Hub,1,49.00,,completed
+SO-10021,2026-09-15,C-0056,North,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10045,2026-09-15,C-0029,West,Books,Kids Atlas,1,19.50,,completed
+SO-10045,2026-09-15,C-0029,West,Sports,Water Bottle,3,14.99,0.15,completed
+SO-10003,2026-09-17,C-0039,North,Books,Data Analysis Handbook,3,39.00,0.05,completed
+SO-10003,2026-09-17,C-0039,North,Sports,Yoga Mat,2,29.50,,completed
+SO-10003,2026-09-17,C-0039,North,Sports,Running Shoes,1,119.00,,completed
+SO-10012,2026-09-17,C-0032,North,Home & Kitchen,Air Fryer,2,129.00,,completed
+SO-10015,2026-09-18,C-0050,North,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10015,2026-09-18,C-0050,North,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10020,2026-09-18,C-0009,West,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10020,2026-09-18,C-0009,West,Books,Cookbook,2,24.00,0.05,completed
+SO-10026,2026-09-19,C-0031,South,Electronics,USB-C Hub,3,49.00,,completed
+SO-10026,2026-09-19,C-0031,South,Electronics,USB-C Hub,1,49.00,0.05,completed
+SO-10028,2026-09-19,C-0034,East,Sports,Yoga Mat,2,29.50,,returned
+SO-10008,2026-09-20,C-0041,South,Home & Kitchen,Chef Knife,1,89.00,0.05,completed
+SO-10013,2026-09-20,C-0005,West,Sports,Water Bottle,1,14.99,,completed
+SO-10013,2026-09-20,C-0005,West,Sports,Water Bottle,1,14.99,,completed
+SO-10001,2026-09-21,C-0008,North,Home & Kitchen,Coffee Grinder,1,59.90,0.15,completed
+SO-10023,2026-09-21,C-0035,North,Home & Kitchen,Chef Knife,2,89.00,0.05,returned
+SO-10063,2026-09-21,C-0018,West,Sports,Running Shoes,1,119.00,,completed
+SO-10063,2026-09-21,C-0018,West,Sports,Running Shoes,2,119.00,,completed
+SO-10063,2026-09-21,C-0018,West,Books,Cookbook,2,24.00,,completed
+SO-10066,2026-09-21,C-0046,West,Electronics,Noise-Cancelling Headphones,2,199.00,,completed
+SO-10002,2026-09-22,C-0048,North,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10049,2026-09-22,C-0034,East,Books,Kids Atlas,1,19.50,0.05,returned
+SO-10049,2026-09-22,C-0034,East,Books,Cookbook,1,24.00,,returned
+SO-10065,2026-09-23,C-0057,East,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10065,2026-09-23,C-0057,East,Books,Kids Atlas,2,19.50,,completed
+SO-10067,2026-09-23,C-0016,East,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10032,2026-09-24,C-0036,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10032,2026-09-24,C-0036,South,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10034,2026-09-24,C-0029,West,Electronics,USB-C Hub,1,49.00,0.10,completed
+SO-10043,2026-09-24,C-0058,East,Books,Cookbook,1,24.00,0.05,completed
+SO-10043,2026-09-24,C-0058,East,Home & Kitchen,Coffee Grinder,2,59.90,0.05,completed
+SO-10043,2026-09-24,C-0058,East,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10054,2026-09-24,C-0048,South,Books,Cookbook,2,24.00,,completed
+SO-10060,2026-09-24,C-0046,North,Sports,Yoga Mat,1,29.50,0.10,completed
+SO-10069,2026-09-24,C-0035,South,Books,Cookbook,3,24.00,0.15,completed
+SO-10069,2026-09-24,C-0035,South,Sports,Yoga Mat,1,29.50,,completed
+SO-10069,2026-09-24,C-0035,South,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10004,2026-09-25,C-0022,North,Sports,Running Shoes,1,119.00,0.10,completed
+SO-10058,2026-09-25,C-0042,North,Home & Kitchen,Coffee Grinder,1,59.90,0.10,completed
+SO-10005,2026-09-26,C-0003,West,Electronics,Noise-Cancelling Headphones,3,199.00,0.15,completed
+SO-10005,2026-09-26,C-0003,West,Sports,Water Bottle,1,14.99,,completed
+SO-10038,2026-09-26,C-0060,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10038,2026-09-26,C-0060,West,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10038,2026-09-26,C-0060,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10035,2026-09-27,C-0024,South,Sports,Running Shoes,1,119.00,,completed
+SO-10039,2026-09-27,C-0051,South,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10039,2026-09-27,C-0051,South,Electronics,Noise-Cancelling Headphones,3,199.00,,completed
+SO-10039,2026-09-27,C-0051,South,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10050,2026-09-27,C-0041,East,Books,Kids Atlas,1,19.50,,completed
+SO-10050,2026-09-27,C-0041,East,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10053,2026-09-28,C-0057,West,Sports,Running Shoes,3,119.00,0.05,completed
+SO-10064,2026-09-28,C-0021,South,Sports,Running Shoes,3,119.00,,completed
+SO-10019,2026-09-29,C-0003,East,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10027,2026-09-29,C-0037,South,Electronics,4K Monitor,3,"1,299.00",0.15,completed
+SO-10033,2026-09-29,C-0059,North,Sports,Yoga Mat,1,29.50,,completed
+SO-10033,2026-09-29,C-0059,North,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10009,2026-09-30,C-0041,South,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10025,2026-09-30,C-0051,West,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10025,2026-09-30,C-0051,West,Home & Kitchen,Coffee Grinder,3,59.90,0.10,completed
+SO-10025,2026-09-30,C-0051,West,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10037,2026-09-30,C-0060,South,Books,Data Analysis Handbook,1,39.00,,cancelled
+SO-10061,2026-09-30,C-0020,West,Home & Kitchen,Coffee Grinder,1,59.90,0.10,completed
+SO-10061,2026-09-30,C-0020,West,Electronics,Noise-Cancelling Headphones,3,199.00,0.15,completed
+SO-10061,2026-09-30,C-0020,West,Electronics,Wireless Mouse,3,24.99,,completed
+SO-10078,2026-10-02,C-0056,East,Electronics,USB-C Hub,3,49.00,0.15,completed
+SO-10124,2026-10-02,C-0001,South,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10137,2026-10-02,C-0081,East,Books,Cookbook,3,24.00,,completed
+SO-10147,2026-10-02,C-0051,East,Sports,Yoga Mat,1,29.50,,completed
+SO-10076,2026-10-03,C-0088,South,Home & Kitchen,Chef Knife,3,89.00,,cancelled
+SO-10076,2026-10-03,C-0088,South,Home & Kitchen,Air Fryer,1,129.00,,cancelled
+SO-10076,2026-10-03,C-0088,South,Home & Kitchen,Coffee Grinder,1,59.90,,cancelled
+SO-10113,2026-10-03,C-0011,East,Home & Kitchen,Chef Knife,3,89.00,0.10,completed
+SO-10128,2026-10-03,C-0056,North,Books,Kids Atlas,2,19.50,,completed
+SO-10128,2026-10-03,C-0056,North,Sports,Water Bottle,1,14.99,,completed
+SO-10071,2026-10-04,C-0002,East,Sports,Yoga Mat,1,29.50,,completed
+SO-10071,2026-10-04,C-0002,East,Books,Data Analysis Handbook,2,39.00,,completed
+SO-10125,2026-10-04,C-0001,West,Home & Kitchen,Chef Knife,1,89.00,0.10,completed
+SO-10093,2026-10-05,C-0032,West,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10108,2026-10-05,C-0073,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10108,2026-10-05,C-0073,South,Sports,Yoga Mat,1,29.50,0.10,completed
+SO-10135,2026-10-05,C-0008,West,Electronics,USB-C Hub,1,49.00,,completed
+SO-10100,2026-10-06,C-0026,South,Sports,Yoga Mat,2,29.50,,completed
+SO-10107,2026-10-07,C-0016,West,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10140,2026-10-07,C-0029,South,Electronics,Wireless Mouse,1,24.99,0.15,completed
+SO-10073,2026-10-08,C-0067,West,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10073,2026-10-08,C-0067,West,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10092,2026-10-08,C-0012,West,Electronics,4K Monitor,1,"1,299.00",,returned
+SO-10092,2026-10-08,C-0012,West,Electronics,Wireless Mouse,1,24.99,,returned
+SO-10092,2026-10-08,C-0012,West,Sports,Running Shoes,2,119.00,,returned
+SO-10130,2026-10-08,C-0014,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10151,2026-10-08,C-0054,West,Electronics,USB-C Hub,1,49.00,0.15,completed
+SO-10151,2026-10-08,C-0054,West,Sports,Running Shoes,3,119.00,,completed
+SO-10074,2026-10-09,C-0085,North,Electronics,USB-C Hub,2,49.00,,completed
+SO-10082,2026-10-09,C-0042,North,Electronics,4K Monitor,1,"1,299.00",0.05,returned
+SO-10082,2026-10-09,C-0042,North,Home & Kitchen,Air Fryer,3,129.00,,returned
+SO-10102,2026-10-09,C-0069,North,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10102,2026-10-09,C-0069,North,Electronics,USB-C Hub,1,49.00,0.05,completed
+SO-10102,2026-10-09,C-0069,North,Sports,Water Bottle,1,14.99,,completed
+SO-10109,2026-10-09,C-0019,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10096,2026-10-10,C-0082,West,Sports,Yoga Mat,2,29.50,0.05,completed
+SO-10096,2026-10-10,C-0082,West,Electronics,USB-C Hub,3,49.00,0.05,completed
+SO-10127,2026-10-10,C-0015,West,Home & Kitchen,Air Fryer,1,129.00,0.05,completed
+SO-10129,2026-10-11,C-0022,North,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10097,2026-10-12,C-0074,East,Electronics,4K Monitor,1,"1,299.00",,returned
+SO-10110,2026-10-12,C-0031,East,Electronics,USB-C Hub,2,49.00,0.15,completed
+SO-10119,2026-10-12,C-0015,East,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10119,2026-10-12,C-0015,East,Sports,Water Bottle,1,14.99,,completed
+SO-10120,2026-10-12,C-0001,South,Books,Data Analysis Handbook,1,39.00,,cancelled
+SO-10120,2026-10-12,C-0001,South,Electronics,USB-C Hub,2,49.00,0.05,cancelled
+SO-10152,2026-10-12,C-0031,West,Electronics,Noise-Cancelling Headphones,3,199.00,,completed
+SO-10152,2026-10-12,C-0031,West,Electronics,4K Monitor,1,"1,299.00",0.05,completed
+SO-10152,2026-10-12,C-0031,West,Books,Cookbook,1,24.00,,completed
+SO-10090,2026-10-14,C-0084,South,Sports,Water Bottle,2,14.99,0.15,completed
+SO-10116,2026-10-14,C-0013,East,Sports,Running Shoes,2,119.00,,completed
+SO-10116,2026-10-14,C-0013,East,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10116,2026-10-14,C-0013,East,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10075,2026-10-15,C-0089,West,Sports,Water Bottle,2,14.99,,completed
+SO-10084,2026-10-15,C-0090,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10084,2026-10-15,C-0090,West,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10084,2026-10-15,C-0090,West,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10121,2026-10-15,C-0044,South,Sports,Water Bottle,1,14.99,0.10,completed
+SO-10121,2026-10-15,C-0044,South,Electronics,USB-C Hub,3,49.00,,completed
+SO-10121,2026-10-15,C-0044,South,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10132,2026-10-15,C-0009,West,Sports,Water Bottle,1,14.99,,completed
+SO-10144,2026-10-15,C-0060,East,Books,Data Analysis Handbook,3,39.00,,completed
+SO-10144,2026-10-15,C-0060,East,Home & Kitchen,Chef Knife,2,89.00,,completed
+SO-10072,2026-10-16,C-0010,North,Sports,Yoga Mat,1,29.50,,completed
+SO-10072,2026-10-16,C-0010,North,Books,Kids Atlas,3,19.50,0.10,completed
+SO-10085,2026-10-16,C-0038,East,Books,Data Analysis Handbook,3,39.00,0.05,completed
+SO-10085,2026-10-16,C-0038,East,Home & Kitchen,Chef Knife,3,89.00,,completed
+SO-10089,2026-10-16,C-0005,South,Sports,Yoga Mat,1,29.50,0.05,completed
+SO-10089,2026-10-16,C-0005,South,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10104,2026-10-16,C-0015,North,Home & Kitchen,Chef Knife,1,89.00,0.05,completed
+SO-10104,2026-10-16,C-0015,North,Books,Kids Atlas,1,19.50,0.15,completed
+SO-10086,2026-10-17,C-0018,North,Sports,Water Bottle,1,14.99,,completed
+SO-10086,2026-10-17,C-0018,North,Sports,Water Bottle,3,14.99,,completed
+SO-10111,2026-10-17,C-0015,North,Electronics,4K Monitor,1,"1,299.00",0.10,completed
+SO-10126,2026-10-17,C-0072,East,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10126,2026-10-17,C-0072,East,Electronics,Noise-Cancelling Headphones,2,199.00,0.10,completed
+SO-10126,2026-10-17,C-0072,East,Books,Kids Atlas,2,19.50,0.15,completed
+SO-10133,2026-10-17,C-0010,East,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10114,2026-10-18,C-0042,West,Sports,Running Shoes,3,119.00,0.10,returned
+SO-10114,2026-10-18,C-0042,West,Books,Data Analysis Handbook,1,39.00,0.15,returned
+SO-10150,2026-10-18,C-0078,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10079,2026-10-19,C-0003,East,Books,Kids Atlas,2,19.50,0.15,completed
+SO-10087,2026-10-19,C-0085,West,Books,Cookbook,3,24.00,,cancelled
+SO-10087,2026-10-19,C-0085,West,Books,Cookbook,1,24.00,,cancelled
+SO-10098,2026-10-19,C-0088,North,Books,Cookbook,3,24.00,,cancelled
+SO-10098,2026-10-19,C-0088,North,Sports,Yoga Mat,1,29.50,0.15,cancelled
+SO-10098,2026-10-19,C-0088,North,Sports,Water Bottle,1,14.99,0.15,cancelled
+SO-10091,2026-10-21,C-0011,East,Books,Cookbook,2,24.00,0.15,completed
+SO-10091,2026-10-21,C-0011,East,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10099,2026-10-21,C-0013,North,Electronics,Noise-Cancelling Headphones,1,199.00,0.15,completed
+SO-10099,2026-10-21,C-0013,North,Electronics,Noise-Cancelling Headphones,2,199.00,,completed
+SO-10103,2026-10-21,C-0060,East,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10134,2026-10-21,C-0012,West,Electronics,4K Monitor,1,"1,299.00",0.10,completed
+SO-10134,2026-10-21,C-0012,West,Sports,Water Bottle,3,14.99,0.05,completed
+SO-10122,2026-10-22,C-0055,West,Sports,Yoga Mat,1,29.50,0.10,completed
+SO-10122,2026-10-22,C-0055,West,Sports,Running Shoes,1,119.00,,completed
+SO-10123,2026-10-22,C-0087,West,Electronics,USB-C Hub,3,49.00,0.05,completed
+SO-10088,2026-10-23,C-0031,West,Electronics,Noise-Cancelling Headphones,2,199.00,0.15,completed
+SO-10088,2026-10-23,C-0031,West,Books,Cookbook,1,24.00,0.15,completed
+SO-10136,2026-10-23,C-0057,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10136,2026-10-23,C-0057,West,Books,Cookbook,3,24.00,,completed
+SO-10083,2026-10-25,C-0064,West,Sports,Water Bottle,1,14.99,,completed
+SO-10143,2026-10-25,C-0058,South,Books,Data Analysis Handbook,3,39.00,,completed
+SO-10149,2026-10-25,C-0061,West,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10077,2026-10-26,C-0040,East,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10077,2026-10-26,C-0040,East,Books,Cookbook,3,24.00,,completed
+SO-10117,2026-10-26,C-0017,North,Sports,Water Bottle,2,14.99,,completed
+SO-10117,2026-10-26,C-0017,North,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10142,2026-10-26,C-0022,West,Home & Kitchen,Chef Knife,1,89.00,0.10,completed
+SO-10139,2026-10-27,C-0017,North,Sports,Yoga Mat,1,29.50,,completed
+SO-10139,2026-10-27,C-0017,North,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10146,2026-10-27,C-0056,North,Books,Cookbook,2,24.00,,returned
+SO-10081,2026-10-28,C-0021,East,Sports,Water Bottle,3,14.99,0.05,completed
+SO-10081,2026-10-28,C-0021,East,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10094,2026-10-28,C-0049,South,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-10094,2026-10-28,C-0049,South,Books,Cookbook,1,24.00,0.15,completed
+SO-10106,2026-10-28,C-0047,North,Sports,Yoga Mat,1,29.50,0.05,returned
+SO-10115,2026-10-28,C-0084,South,Books,Cookbook,2,24.00,0.05,completed
+SO-10138,2026-10-28,C-0020,East,Home & Kitchen,Chef Knife,2,89.00,,completed
+SO-10138,2026-10-28,C-0020,East,Home & Kitchen,Air Fryer,1,129.00,0.15,completed
+SO-10138,2026-10-28,C-0020,East,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10145,2026-10-28,C-0048,North,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10145,2026-10-28,C-0048,North,Sports,Running Shoes,1,119.00,0.10,completed
+SO-10095,2026-10-29,C-0060,East,Electronics,4K Monitor,3,"1,299.00",,completed
+SO-10105,2026-10-29,C-0054,North,Books,Cookbook,1,24.00,,completed
+SO-10105,2026-10-29,C-0054,North,Home & Kitchen,Chef Knife,1,89.00,0.05,completed
+SO-10141,2026-10-29,C-0080,South,Home & Kitchen,Coffee Grinder,3,59.90,0.15,completed
+SO-10080,2026-10-30,C-0036,South,Books,Data Analysis Handbook,1,39.00,0.05,returned
+SO-10080,2026-10-30,C-0036,South,Books,Cookbook,1,24.00,,returned
+SO-10148,2026-10-30,C-0013,East,Electronics,Noise-Cancelling Headphones,1,199.00,0.05,completed
+SO-10101,2026-10-31,C-0038,East,Electronics,USB-C Hub,2,49.00,,completed
+SO-10101,2026-10-31,C-0038,East,Sports,Yoga Mat,1,29.50,0.05,completed
+SO-10112,2026-10-31,C-0079,North,Sports,Running Shoes,1,119.00,0.15,completed
+SO-10112,2026-10-31,C-0079,North,Electronics,4K Monitor,2,"1,299.00",0.05,completed
+SO-10112,2026-10-31,C-0079,North,Electronics,4K Monitor,2,"1,299.00",0.15,completed
+SO-10118,2026-10-31,C-0037,East,Home & Kitchen,Coffee Grinder,2,59.90,0.15,completed
+SO-10118,2026-10-31,C-0037,East,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10131,2026-10-31,C-0081,West,Books,Kids Atlas,3,19.50,0.10,completed
+SO-10131,2026-10-31,C-0081,West,Sports,Water Bottle,1,14.99,,completed
+SO-10204,2026-11-02,C-0037,West,Books,Cookbook,2,24.00,0.05,completed
+SO-10207,2026-11-02,C-0104,West,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10159,2026-11-03,C-0086,West,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10159,2026-11-03,C-0086,West,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10159,2026-11-03,C-0086,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10163,2026-11-03,C-0104,East,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10163,2026-11-03,C-0104,East,Home & Kitchen,Chef Knife,1,89.00,0.10,completed
+SO-10163,2026-11-03,C-0104,East,Electronics,USB-C Hub,1,49.00,,completed
+SO-10174,2026-11-04,C-0007,East,Books,Data Analysis Handbook,1,39.00,,returned
+SO-10174,2026-11-04,C-0007,East,Sports,Yoga Mat,2,29.50,,returned
+SO-10190,2026-11-04,C-0088,South,Home & Kitchen,Chef Knife,2,89.00,0.15,completed
+SO-10190,2026-11-04,C-0088,South,Books,Kids Atlas,1,19.50,,completed
+SO-10232,2026-11-04,C-0017,North,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10232,2026-11-04,C-0017,North,Sports,Water Bottle,3,14.99,,completed
+SO-10245,2026-11-04,C-0038,West,Electronics,USB-C Hub,1,49.00,,cancelled
+SO-10169,2026-11-05,C-0022,East,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10169,2026-11-05,C-0022,East,Sports,Water Bottle,3,14.99,,completed
+SO-10180,2026-11-05,C-0078,South,Sports,Yoga Mat,3,29.50,0.05,completed
+SO-10180,2026-11-05,C-0078,South,Sports,Water Bottle,3,14.99,,completed
+SO-10199,2026-11-05,C-0062,South,Sports,Running Shoes,3,119.00,0.15,completed
+SO-10199,2026-11-05,C-0062,South,Books,Kids Atlas,1,19.50,0.15,completed
+SO-10201,2026-11-05,C-0022,East,Electronics,USB-C Hub,3,49.00,0.15,completed
+SO-10201,2026-11-05,C-0022,East,Books,Data Analysis Handbook,2,39.00,0.10,completed
+SO-10238,2026-11-05,C-0039,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10238,2026-11-05,C-0039,East,Books,Cookbook,2,24.00,,completed
+SO-10238,2026-11-05,C-0039,East,Home & Kitchen,Chef Knife,1,89.00,0.05,completed
+SO-10171,2026-11-06,C-0057,West,Sports,Water Bottle,1,14.99,,completed
+SO-10161,2026-11-08,C-0015,North,Books,Kids Atlas,1,19.50,,completed
+SO-10161,2026-11-08,C-0015,North,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10217,2026-11-09,C-0071,West,Sports,Yoga Mat,3,29.50,0.05,completed
+SO-10231,2026-11-09,C-0020,West,Home & Kitchen,Air Fryer,1,129.00,0.05,completed
+SO-10231,2026-11-09,C-0020,West,Sports,Yoga Mat,1,29.50,,completed
+SO-10231,2026-11-09,C-0020,West,Sports,Running Shoes,1,119.00,,completed
+SO-10244,2026-11-09,C-0029,South,Books,Kids Atlas,3,19.50,0.10,completed
+SO-10244,2026-11-09,C-0029,South,Home & Kitchen,Chef Knife,2,89.00,,completed
+SO-10158,2026-11-10,C-0058,West,Sports,Running Shoes,1,119.00,,completed
+SO-10158,2026-11-10,C-0058,West,Books,Cookbook,1,24.00,0.15,completed
+SO-10209,2026-11-10,C-0030,East,Sports,Yoga Mat,1,29.50,,completed
+SO-10209,2026-11-10,C-0030,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10209,2026-11-10,C-0030,East,Electronics,USB-C Hub,2,49.00,0.15,completed
+SO-10214,2026-11-10,C-0117,North,Electronics,4K Monitor,3,"1,299.00",,completed
+SO-10228,2026-11-10,C-0021,South,Sports,Running Shoes,1,119.00,0.15,completed
+SO-10228,2026-11-10,C-0021,South,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10235,2026-11-10,C-0035,West,Books,Cookbook,1,24.00,0.05,completed
+SO-10191,2026-11-11,C-0037,North,Home & Kitchen,Air Fryer,1,129.00,0.15,cancelled
+SO-10197,2026-11-11,C-0039,North,Home & Kitchen,Coffee Grinder,1,59.90,0.15,completed
+SO-10246,2026-11-11,C-0059,South,Books,Data Analysis Handbook,2,39.00,0.05,completed
+SO-10247,2026-11-11,C-0009,East,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10247,2026-11-11,C-0009,East,Home & Kitchen,Air Fryer,3,129.00,,completed
+SO-10247,2026-11-11,C-0009,East,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10153,2026-11-12,C-0101,North,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10153,2026-11-12,C-0101,North,Sports,Water Bottle,1,14.99,,completed
+SO-10153,2026-11-12,C-0101,North,Books,Kids Atlas,1,19.50,0.05,completed
+SO-10166,2026-11-12,C-0017,South,Books,Kids Atlas,1,19.50,,completed
+SO-10176,2026-11-12,C-0007,North,Books,Cookbook,1,24.00,0.10,completed
+SO-10176,2026-11-12,C-0007,North,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10221,2026-11-12,C-0008,West,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10160,2026-11-13,C-0073,North,Books,Cookbook,2,24.00,,completed
+SO-10160,2026-11-13,C-0073,North,Electronics,USB-C Hub,1,49.00,0.10,completed
+SO-10160,2026-11-13,C-0073,North,Books,Cookbook,1,24.00,0.15,completed
+SO-10203,2026-11-13,C-0033,North,Electronics,Wireless Mouse,1,24.99,0.05,completed
+SO-10203,2026-11-13,C-0033,North,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10225,2026-11-13,C-0071,West,Home & Kitchen,Coffee Grinder,2,59.90,0.05,completed
+SO-10170,2026-11-14,C-0080,North,Sports,Water Bottle,2,14.99,,completed
+SO-10170,2026-11-14,C-0080,North,Home & Kitchen,Air Fryer,1,129.00,0.05,completed
+SO-10170,2026-11-14,C-0080,North,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10184,2026-11-14,C-0065,West,Electronics,USB-C Hub,1,49.00,0.10,cancelled
+SO-10184,2026-11-14,C-0065,West,Sports,Water Bottle,3,14.99,0.05,cancelled
+SO-10184,2026-11-14,C-0065,West,Books,Cookbook,2,24.00,,cancelled
+SO-10212,2026-11-14,C-0072,South,Home & Kitchen,Chef Knife,1,89.00,0.15,completed
+SO-10229,2026-11-14,C-0030,North,Books,Cookbook,1,24.00,,completed
+SO-10229,2026-11-14,C-0030,North,Books,Cookbook,1,24.00,,completed
+SO-10178,2026-11-15,C-0098,East,Electronics,USB-C Hub,2,49.00,,completed
+SO-10178,2026-11-15,C-0098,East,Sports,Running Shoes,1,119.00,0.10,completed
+SO-10198,2026-11-15,C-0040,South,Sports,Water Bottle,1,14.99,,completed
+SO-10198,2026-11-15,C-0040,South,Sports,Water Bottle,1,14.99,,completed
+SO-10237,2026-11-15,C-0014,South,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10237,2026-11-15,C-0014,South,Books,Cookbook,3,24.00,0.05,completed
+SO-10240,2026-11-15,C-0103,East,Books,Kids Atlas,1,19.50,0.05,completed
+SO-10219,2026-11-16,C-0024,North,Electronics,Wireless Mouse,1,24.99,0.05,completed
+SO-10227,2026-11-16,C-0035,North,Sports,Water Bottle,1,14.99,0.10,cancelled
+SO-10227,2026-11-16,C-0035,North,Home & Kitchen,Chef Knife,1,89.00,,cancelled
+SO-10227,2026-11-16,C-0035,North,Home & Kitchen,Air Fryer,1,129.00,0.05,cancelled
+SO-10236,2026-11-16,C-0101,North,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10155,2026-11-17,C-0051,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10155,2026-11-17,C-0051,West,Sports,Running Shoes,1,119.00,,completed
+SO-10155,2026-11-17,C-0051,West,Books,Cookbook,2,24.00,0.15,completed
+SO-10167,2026-11-17,C-0020,East,Home & Kitchen,Chef Knife,1,89.00,0.10,completed
+SO-10175,2026-11-17,C-0060,West,Electronics,Wireless Mouse,3,24.99,0.05,cancelled
+SO-10175,2026-11-17,C-0060,West,Books,Data Analysis Handbook,3,39.00,,cancelled
+SO-10216,2026-11-17,C-0113,West,Books,Cookbook,1,24.00,,completed
+SO-10216,2026-11-17,C-0113,West,Sports,Running Shoes,3,119.00,,completed
+SO-10216,2026-11-17,C-0113,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10222,2026-11-17,C-0093,East,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10173,2026-11-18,C-0014,East,Sports,Running Shoes,1,119.00,,completed
+SO-10210,2026-11-18,C-0064,North,Books,Kids Atlas,2,19.50,,returned
+SO-10210,2026-11-18,C-0064,North,Books,Data Analysis Handbook,2,39.00,,returned
+SO-10210,2026-11-18,C-0064,North,Home & Kitchen,Air Fryer,1,129.00,0.05,returned
+SO-10230,2026-11-18,C-0049,West,Books,Data Analysis Handbook,1,39.00,0.10,completed
+SO-10230,2026-11-18,C-0049,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10224,2026-11-19,C-0032,South,Electronics,Wireless Mouse,2,24.99,0.05,completed
+SO-10243,2026-11-19,C-0083,West,Books,Data Analysis Handbook,1,39.00,,returned
+SO-10157,2026-11-20,C-0106,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10162,2026-11-20,C-0037,West,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10208,2026-11-20,C-0005,West,Electronics,USB-C Hub,1,49.00,0.15,completed
+SO-10208,2026-11-20,C-0005,West,Books,Cookbook,3,24.00,,completed
+SO-10208,2026-11-20,C-0005,West,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10233,2026-11-20,C-0101,East,Sports,Running Shoes,1,119.00,0.05,cancelled
+SO-10242,2026-11-20,C-0062,West,Books,Kids Atlas,1,19.50,,completed
+SO-10242,2026-11-20,C-0062,West,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10242,2026-11-20,C-0062,West,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10226,2026-11-21,C-0101,East,Electronics,USB-C Hub,3,49.00,,completed
+SO-10241,2026-11-21,C-0039,South,Books,Cookbook,2,24.00,,completed
+SO-10182,2026-11-22,C-0015,West,Electronics,4K Monitor,3,"1,299.00",,completed
+SO-10182,2026-11-22,C-0015,West,Home & Kitchen,Air Fryer,3,129.00,,completed
+SO-10182,2026-11-22,C-0015,West,Books,Data Analysis Handbook,3,39.00,0.10,completed
+SO-10187,2026-11-22,C-0070,West,Sports,Yoga Mat,1,29.50,,cancelled
+SO-10187,2026-11-22,C-0070,West,Sports,Water Bottle,1,14.99,,cancelled
+SO-10165,2026-11-23,C-0093,West,Electronics,USB-C Hub,1,49.00,,completed
+SO-10165,2026-11-23,C-0093,West,Books,Cookbook,3,24.00,0.15,completed
+SO-10186,2026-11-23,C-0091,West,Sports,Running Shoes,3,119.00,,completed
+SO-10189,2026-11-23,C-0035,South,Home & Kitchen,Coffee Grinder,3,59.90,,completed
+SO-10189,2026-11-23,C-0035,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10189,2026-11-23,C-0035,South,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10195,2026-11-23,C-0024,North,Home & Kitchen,Coffee Grinder,2,59.90,0.10,completed
+SO-10215,2026-11-23,C-0027,West,Sports,Running Shoes,2,119.00,0.05,cancelled
+SO-10215,2026-11-23,C-0027,West,Sports,Running Shoes,1,119.00,,cancelled
+SO-10177,2026-11-24,C-0047,West,Electronics,USB-C Hub,3,49.00,,completed
+SO-10177,2026-11-24,C-0047,West,Sports,Yoga Mat,3,29.50,0.05,completed
+SO-10234,2026-11-24,C-0116,South,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10179,2026-11-25,C-0019,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10179,2026-11-25,C-0019,South,Sports,Running Shoes,2,119.00,0.10,completed
+SO-10183,2026-11-25,C-0108,West,Home & Kitchen,Coffee Grinder,1,59.90,0.10,completed
+SO-10183,2026-11-25,C-0108,West,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-10183,2026-11-25,C-0108,West,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10200,2026-11-25,C-0032,North,Sports,Yoga Mat,1,29.50,0.10,completed
+SO-10200,2026-11-25,C-0032,North,Electronics,USB-C Hub,3,49.00,0.10,completed
+SO-10206,2026-11-25,C-0003,East,Books,Kids Atlas,1,19.50,0.05,completed
+SO-10206,2026-11-25,C-0003,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10206,2026-11-25,C-0003,East,Sports,Yoga Mat,1,29.50,0.15,completed
+SO-10154,2026-11-26,C-0018,North,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10154,2026-11-26,C-0018,North,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10164,2026-11-26,C-0064,North,Sports,Running Shoes,1,119.00,0.10,completed
+SO-10164,2026-11-26,C-0064,North,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10202,2026-11-26,C-0008,West,Books,Kids Atlas,3,19.50,,completed
+SO-10202,2026-11-26,C-0008,West,Books,Kids Atlas,1,19.50,,completed
+SO-10181,2026-11-27,C-0066,West,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10196,2026-11-27,C-0055,East,Electronics,USB-C Hub,2,49.00,,completed
+SO-10196,2026-11-27,C-0055,East,Sports,Yoga Mat,1,29.50,,completed
+SO-10196,2026-11-27,C-0055,East,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10218,2026-11-27,C-0032,West,Sports,Running Shoes,2,119.00,0.05,completed
+SO-10218,2026-11-27,C-0032,West,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10218,2026-11-27,C-0032,West,Home & Kitchen,Coffee Grinder,3,59.90,0.15,completed
+SO-10220,2026-11-27,C-0081,South,Electronics,USB-C Hub,2,49.00,0.10,completed
+SO-10239,2026-11-27,C-0101,West,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10239,2026-11-27,C-0101,West,Electronics,4K Monitor,1,"1,299.00",0.15,completed
+SO-10168,2026-11-28,C-0011,East,Sports,Yoga Mat,1,29.50,0.15,completed
+SO-10168,2026-11-28,C-0011,East,Electronics,USB-C Hub,3,49.00,0.10,completed
+SO-10172,2026-11-28,C-0092,East,Books,Data Analysis Handbook,3,39.00,,completed
+SO-10205,2026-11-28,C-0118,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10205,2026-11-28,C-0118,West,Home & Kitchen,Air Fryer,3,129.00,0.05,completed
+SO-10205,2026-11-28,C-0118,West,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10211,2026-11-28,C-0029,East,Books,Data Analysis Handbook,2,39.00,0.10,completed
+SO-10156,2026-11-29,C-0050,East,Books,Cookbook,1,24.00,0.10,returned
+SO-10156,2026-11-29,C-0050,East,Electronics,4K Monitor,2,"1,299.00",,returned
+SO-10185,2026-11-30,C-0069,East,Sports,Water Bottle,1,14.99,0.05,completed
+SO-10185,2026-11-30,C-0069,East,Home & Kitchen,Chef Knife,1,89.00,0.10,completed
+SO-10185,2026-11-30,C-0069,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10188,2026-11-30,C-0057,East,Home & Kitchen,Air Fryer,3,129.00,,completed
+SO-10192,2026-11-30,C-0118,South,Electronics,4K Monitor,1,"1,299.00",0.05,completed
+SO-10193,2026-11-30,C-0096,East,Sports,Water Bottle,1,14.99,0.10,cancelled
+SO-10194,2026-11-30,C-0043,East,Books,Data Analysis Handbook,2,39.00,0.10,completed
+SO-10194,2026-11-30,C-0043,East,Sports,Yoga Mat,1,29.50,,completed
+SO-10194,2026-11-30,C-0043,East,Home & Kitchen,Air Fryer,1,129.00,0.05,completed
+SO-10213,2026-11-30,C-0058,East,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10213,2026-11-30,C-0058,East,Electronics,Wireless Mouse,3,24.99,,completed
+SO-10213,2026-11-30,C-0058,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10223,2026-11-30,C-0013,South,Sports,Running Shoes,2,119.00,,completed
+SO-10223,2026-11-30,C-0013,South,Electronics,Noise-Cancelling Headphones,2,199.00,0.05,completed
+SO-10281,2026-12-01,C-0012,North,Electronics,USB-C Hub,1,49.00,,completed
+SO-10281,2026-12-01,C-0012,North,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10301,2026-12-01,C-0072,North,Sports,Yoga Mat,1,29.50,,completed
+SO-10301,2026-12-01,C-0072,North,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10303,2026-12-01,C-0091,South,Books,Kids Atlas,1,19.50,,completed
+SO-10333,2026-12-02,C-0093,South,Books,Kids Atlas,1,19.50,,completed
+SO-10333,2026-12-02,C-0093,South,Home & Kitchen,Chef Knife,3,89.00,0.05,completed
+SO-10273,2026-12-03,C-0136,North,Home & Kitchen,Chef Knife,2,89.00,0.10,returned
+SO-10286,2026-12-03,C-0012,South,Books,Kids Atlas,2,19.50,,cancelled
+SO-10286,2026-12-03,C-0012,South,Electronics,Wireless Mouse,1,24.99,0.10,cancelled
+SO-10322,2026-12-03,C-0089,West,Home & Kitchen,Air Fryer,2,129.00,,returned
+SO-10322,2026-12-03,C-0089,West,Books,Kids Atlas,2,19.50,0.15,returned
+SO-10278,2026-12-04,C-0004,South,Books,Cookbook,3,24.00,0.10,completed
+SO-10260,2026-12-05,C-0083,South,Books,Cookbook,3,24.00,,completed
+SO-10260,2026-12-05,C-0083,South,Sports,Running Shoes,1,119.00,0.05,completed
+SO-10260,2026-12-05,C-0083,South,Electronics,4K Monitor,1,"1,299.00",0.10,completed
+SO-10289,2026-12-05,C-0028,South,Books,Data Analysis Handbook,1,39.00,0.10,completed
+SO-10324,2026-12-05,C-0011,West,Books,Data Analysis Handbook,1,39.00,0.15,completed
+SO-10324,2026-12-05,C-0011,West,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10324,2026-12-05,C-0011,West,Books,Kids Atlas,1,19.50,,completed
+SO-90002,2026-12-05,C-0008,South,Sports,Yoga Mat,0,29.50,,completed
+SO-10296,2026-12-06,C-0147,West,Books,Data Analysis Handbook,2,39.00,0.05,completed
+SO-10296,2026-12-06,C-0147,West,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10313,2026-12-06,C-0106,West,Books,Data Analysis Handbook,3,39.00,0.05,cancelled
+SO-90003,2026-12-06,C-0009,East,Electronics,USB-C Hub,2,,,completed
+SO-10275,2026-12-07,C-0011,North,Sports,Water Bottle,2,14.99,0.05,returned
+SO-10275,2026-12-07,C-0011,North,Books,Data Analysis Handbook,3,39.00,0.15,returned
+SO-90004,2026-12-07,C-0010,West,Home & Kitchen,Chef Knife,1,89.00,1.5,completed
+SO-10284,2026-12-08,C-0119,East,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10284,2026-12-08,C-0119,East,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-10285,2026-12-08,C-0139,East,Electronics,Noise-Cancelling Headphones,2,199.00,,completed
+SO-10285,2026-12-08,C-0139,East,Electronics,USB-C Hub,2,49.00,0.05,completed
+SO-10285,2026-12-08,C-0139,East,Electronics,USB-C Hub,1,49.00,0.15,completed
+SO-10256,2026-12-09,C-0058,East,Books,Kids Atlas,1,19.50,0.10,completed
+SO-10256,2026-12-09,C-0058,East,Electronics,Noise-Cancelling Headphones,1,199.00,0.10,completed
+SO-10297,2026-12-09,C-0072,West,Home & Kitchen,Air Fryer,2,129.00,,cancelled
+SO-10254,2026-12-10,C-0036,South,Electronics,Noise-Cancelling Headphones,2,199.00,,completed
+SO-10254,2026-12-10,C-0036,South,Home & Kitchen,Coffee Grinder,3,59.90,0.05,completed
+SO-10288,2026-12-10,C-0067,East,Electronics,Noise-Cancelling Headphones,1,199.00,,cancelled
+SO-10288,2026-12-10,C-0067,East,Home & Kitchen,Coffee Grinder,1,59.90,0.10,cancelled
+SO-10335,2026-12-10,C-0008,West,Home & Kitchen,Coffee Grinder,1,59.90,0.15,completed
+SO-10335,2026-12-10,C-0008,West,Home & Kitchen,Chef Knife,2,89.00,0.15,completed
+SO-10271,2026-12-11,C-0036,South,Home & Kitchen,Air Fryer,3,129.00,0.10,completed
+SO-10315,2026-12-11,C-0044,West,Electronics,Noise-Cancelling Headphones,3,199.00,0.10,completed
+SO-10250,2026-12-12,C-0084,South,Books,Kids Atlas,1,19.50,0.15,completed
+SO-10265,2026-12-12,C-0043,North,Home & Kitchen,Chef Knife,1,89.00,0.15,completed
+SO-10274,2026-12-12,C-0140,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10312,2026-12-12,C-0066,North,Books,Cookbook,2,24.00,0.15,completed
+SO-10321,2026-12-12,C-0048,West,Books,Cookbook,1,24.00,,completed
+SO-10321,2026-12-12,C-0048,West,Electronics,USB-C Hub,1,49.00,0.15,completed
+SO-10277,2026-12-13,C-0017,East,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10277,2026-12-13,C-0017,East,Books,Data Analysis Handbook,3,39.00,0.05,completed
+SO-10277,2026-12-13,C-0017,East,Electronics,Noise-Cancelling Headphones,1,199.00,0.15,completed
+SO-10309,2026-12-13,C-0146,North,Home & Kitchen,Air Fryer,1,129.00,0.10,completed
+SO-10327,2026-12-13,C-0125,West,Books,Data Analysis Handbook,3,39.00,0.10,completed
+SO-10332,2026-12-13,C-0035,North,Electronics,USB-C Hub,2,49.00,,completed
+SO-10282,2026-12-14,C-0082,East,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10282,2026-12-14,C-0082,East,Electronics,4K Monitor,2,"1,299.00",,completed
+SO-10298,2026-12-14,C-0141,West,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10258,2026-12-15,C-0031,South,Sports,Water Bottle,2,14.99,0.15,completed
+SO-10258,2026-12-15,C-0031,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10258,2026-12-15,C-0031,South,Home & Kitchen,Coffee Grinder,1,59.90,0.10,completed
+SO-10269,2026-12-15,C-0090,South,Books,Kids Atlas,2,19.50,0.15,completed
+SO-10334,2026-12-15,C-0046,West,Electronics,Noise-Cancelling Headphones,1,199.00,0.15,completed
+SO-10268,2026-12-16,C-0019,South,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10268,2026-12-16,C-0019,South,Electronics,USB-C Hub,1,49.00,0.15,completed
+SO-10268,2026-12-16,C-0019,South,Electronics,Wireless Mouse,1,24.99,0.10,completed
+SO-10280,2026-12-16,C-0117,East,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10280,2026-12-16,C-0117,East,Electronics,Wireless Mouse,3,24.99,,completed
+SO-10304,2026-12-16,C-0010,North,Home & Kitchen,Coffee Grinder,2,59.90,0.10,completed
+SO-10304,2026-12-16,C-0010,North,Electronics,Noise-Cancelling Headphones,1,199.00,0.10,completed
+SO-10320,2026-12-16,C-0030,East,Books,Kids Atlas,1,19.50,,completed
+SO-10320,2026-12-16,C-0030,East,Books,Data Analysis Handbook,2,39.00,,completed
+SO-10253,2026-12-17,C-0100,West,Books,Cookbook,2,24.00,,completed
+SO-10253,2026-12-17,C-0100,West,Home & Kitchen,Air Fryer,2,129.00,,completed
+SO-10255,2026-12-17,C-0127,West,Books,Cookbook,1,24.00,,completed
+SO-10255,2026-12-17,C-0127,West,Electronics,USB-C Hub,1,49.00,,completed
+SO-10325,2026-12-17,C-0118,North,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10325,2026-12-17,C-0118,North,Home & Kitchen,Air Fryer,3,129.00,0.10,completed
+SO-10248,2026-12-18,C-0110,West,Home & Kitchen,Coffee Grinder,2,59.90,0.15,completed
+SO-10248,2026-12-18,C-0110,West,Books,Data Analysis Handbook,3,39.00,0.15,completed
+SO-10257,2026-12-18,C-0011,West,Electronics,USB-C Hub,1,49.00,,completed
+SO-10257,2026-12-18,C-0011,West,Books,Cookbook,1,24.00,,completed
+SO-10259,2026-12-18,C-0072,South,Electronics,Noise-Cancelling Headphones,1,199.00,0.10,completed
+SO-10259,2026-12-18,C-0072,South,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10259,2026-12-18,C-0072,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10276,2026-12-18,C-0040,East,Home & Kitchen,Coffee Grinder,1,59.90,0.10,completed
+SO-10302,2026-12-18,C-0015,South,Sports,Yoga Mat,1,29.50,,completed
+SO-10302,2026-12-18,C-0015,South,Sports,Water Bottle,3,14.99,,completed
+SO-10263,2026-12-19,C-0034,West,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10263,2026-12-19,C-0034,West,Electronics,Wireless Mouse,2,24.99,,completed
+SO-10263,2026-12-19,C-0034,West,Books,Data Analysis Handbook,1,39.00,0.05,completed
+SO-10307,2026-12-19,C-0026,East,Home & Kitchen,Air Fryer,2,129.00,0.05,completed
+SO-10318,2026-12-19,C-0141,West,Electronics,4K Monitor,1,"1,299.00",,completed
+SO-10323,2026-12-19,C-0061,West,Electronics,USB-C Hub,2,49.00,,completed
+SO-10323,2026-12-19,C-0061,West,Home & Kitchen,Coffee Grinder,1,59.90,,completed
+SO-10251,2026-12-20,C-0100,West,Sports,Water Bottle,1,14.99,,completed
+SO-10262,2026-12-21,C-0092,North,Home & Kitchen,Chef Knife,2,89.00,,completed
+SO-10262,2026-12-21,C-0092,North,Electronics,Noise-Cancelling Headphones,3,199.00,,completed
+SO-10287,2026-12-21,C-0101,North,Books,Kids Atlas,1,19.50,,completed
+SO-10299,2026-12-21,C-0135,South,Electronics,4K Monitor,1,"1,299.00",0.15,completed
+SO-10299,2026-12-21,C-0135,South,Books,Kids Atlas,1,19.50,0.05,completed
+SO-10308,2026-12-21,C-0082,South,Electronics,USB-C Hub,1,49.00,0.05,completed
+SO-10308,2026-12-21,C-0082,South,Electronics,Wireless Mouse,3,24.99,0.15,completed
+SO-10311,2026-12-21,C-0023,East,Home & Kitchen,Coffee Grinder,1,59.90,0.15,completed
+SO-10314,2026-12-21,C-0058,South,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10267,2026-12-22,C-0114,North,Electronics,4K Monitor,1,"1,299.00",0.15,completed
+SO-10294,2026-12-22,C-0022,East,Electronics,Wireless Mouse,2,24.99,,cancelled
+SO-10328,2026-12-22,C-0103,North,Home & Kitchen,Coffee Grinder,2,59.90,0.15,completed
+SO-10261,2026-12-23,C-0095,West,Electronics,Wireless Mouse,2,24.99,0.15,returned
+SO-10264,2026-12-23,C-0034,East,Electronics,Noise-Cancelling Headphones,1,199.00,,completed
+SO-10266,2026-12-23,C-0025,North,Home & Kitchen,Air Fryer,3,129.00,,completed
+SO-10306,2026-12-23,C-0037,North,Electronics,Noise-Cancelling Headphones,2,199.00,0.15,completed
+SO-10272,2026-12-24,C-0073,North,Electronics,USB-C Hub,2,49.00,0.15,completed
+SO-10272,2026-12-24,C-0073,North,Sports,Yoga Mat,2,29.50,0.05,completed
+SO-10272,2026-12-24,C-0073,North,Electronics,USB-C Hub,3,49.00,0.05,completed
+SO-10317,2026-12-24,C-0139,East,Home & Kitchen,Coffee Grinder,2,59.90,,completed
+SO-10326,2026-12-25,C-0026,North,Sports,Running Shoes,1,119.00,0.05,completed
+SO-10279,2026-12-26,C-0067,South,Sports,Yoga Mat,1,29.50,,completed
+SO-10279,2026-12-26,C-0067,South,Books,Cookbook,1,24.00,0.10,completed
+SO-10279,2026-12-26,C-0067,South,Sports,Water Bottle,1,14.99,0.15,completed
+SO-10293,2026-12-26,C-0036,North,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-10295,2026-12-26,C-0033,North,Electronics,Wireless Mouse,1,24.99,0.05,cancelled
+SO-10305,2026-12-26,C-0034,East,Electronics,Wireless Mouse,3,24.99,,completed
+SO-10291,2026-12-27,C-0011,South,Home & Kitchen,Coffee Grinder,1,59.90,0.15,completed
+SO-10319,2026-12-27,C-0123,South,Home & Kitchen,Air Fryer,1,129.00,,completed
+SO-10270,2026-12-28,C-0056,North,Electronics,4K Monitor,2,"1,299.00",,cancelled
+SO-10283,2026-12-28,C-0073,East,Books,Data Analysis Handbook,1,39.00,,completed
+SO-10283,2026-12-28,C-0073,East,Electronics,Noise-Cancelling Headphones,3,199.00,0.15,completed
+SO-10330,2026-12-28,C-0059,South,Books,Cookbook,2,24.00,,completed
+SO-10330,2026-12-28,C-0059,South,Electronics,USB-C Hub,1,49.00,0.05,completed
+SO-10330,2026-12-28,C-0059,South,Books,Kids Atlas,3,19.50,0.05,completed
+SO-10331,2026-12-28,C-0096,North,Electronics,Noise-Cancelling Headphones,3,199.00,0.15,completed
+SO-10249,2026-12-29,C-0051,West,Electronics,USB-C Hub,1,49.00,,completed
+SO-10249,2026-12-29,C-0051,West,Electronics,Wireless Mouse,1,24.99,0.10,completed
+SO-10316,2026-12-29,C-0124,North,Home & Kitchen,Air Fryer,1,129.00,0.05,completed
+SO-10316,2026-12-29,C-0124,North,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10316,2026-12-29,C-0124,North,Home & Kitchen,Chef Knife,3,89.00,0.15,completed
+SO-10252,2026-12-30,C-0022,South,Electronics,Noise-Cancelling Headphones,1,199.00,0.15,completed
+SO-10300,2026-12-30,C-0145,East,Electronics,Noise-Cancelling Headphones,1,199.00,0.10,completed
+SO-10310,2026-12-30,C-0128,South,Home & Kitchen,Chef Knife,1,89.00,,completed
+SO-10329,2026-12-30,C-0069,East,Electronics,4K Monitor,1,"1,299.00",0.15,completed
+SO-10290,2026-12-31,C-0054,West,Electronics,Wireless Mouse,1,24.99,,completed
+SO-10292,2026-12-31,C-0092,West,Electronics,USB-C Hub,2,49.00,,completed
+SO-10292,2026-12-31,C-0092,West,Books,Kids Atlas,3,19.50,0.15,completed
+SO-10292,2026-12-31,C-0092,West,Home & Kitchen,Coffee Grinder,1,59.90,0.05,completed
+SO-90001,2026-13-01,C-0007,North,Books,Cookbook,1,24.00,,completed

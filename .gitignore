@@ -20,8 +20,8 @@ secrets.json
 settings.json
 
 # Runtime data
-data/
-output/
+/data/
+/output/
 .agentcoder/
 
 # Editors and OS
