@@ -1,5 +1,7 @@
 # Multi-Agent Coder
 
+[![CI](https://github.com/shubhanshukumar01/multi-agent-coder/actions/workflows/ci.yml/badge.svg)](https://github.com/shubhanshukumar01/multi-agent-coder/actions/workflows/ci.yml)
+
 Upload a Business Requirements Document (BRD). A small team of AI agents reads it, plans the work, writes a Python tool, tests it, reviews it, and asks you to approve before anything is merged. You watch every step live in a clean web UI.
 
 It is built for the people who own a process (finance, operations, HR, supply chain) and want a working tool for it, and for the developers who want to adapt the framework to their organisation.
@@ -43,7 +45,7 @@ All agents share one state (task, requirements, plan, files changed, test result
 Requires Python 3.10+ and git.
 
 ```bash
-git clone https://github.com/your-org/multi-agent-coder.git
+git clone https://github.com/shubhanshukumar01/multi-agent-coder.git
 cd multi-agent-coder
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate

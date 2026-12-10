@@ -43,7 +43,9 @@ dev = ["pytest>=8", "pytest-asyncio>=0.23"]
 agentcoder = "agentcoder.cli:main"
 
 [project.urls]
-Documentation = "https://github.com/your-org/multi-agent-coder/tree/main/docs"
+Homepage = "https://github.com/shubhanshukumar01/multi-agent-coder"
+Documentation = "https://github.com/shubhanshukumar01/multi-agent-coder/tree/main/docs"
+Issues = "https://github.com/shubhanshukumar01/multi-agent-coder/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/agentcoder"]

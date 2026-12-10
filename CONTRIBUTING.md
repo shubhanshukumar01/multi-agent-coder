@@ -5,7 +5,7 @@ Thanks for helping. Bug reports, docs fixes, new gates and providers are all wel
 ## Set up
 
 ```bash
-git clone https://github.com/your-org/multi-agent-coder.git
+git clone https://github.com/shubhanshukumar01/multi-agent-coder.git
 cd multi-agent-coder
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate

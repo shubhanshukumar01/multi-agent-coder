@@ -27,7 +27,7 @@ What exists today, and what would make the framework stronger. Contributions are
 
 ## Publishing checklist
 
-- [ ] Replace `your-org` in `README.md` and `pyproject.toml` with the real GitHub owner
+- [x] Publish the repository on GitHub
 - [ ] CI is green on Linux and Windows
 - [ ] Tag `v0.1.0` and draft release notes
 - [ ] Optional: publish to PyPI (`python -m build`, `twine upload`)
