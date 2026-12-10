@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentcoder"
+version = "0.1.0"
+description = "Multi-agent coding assistant that turns a Business Requirements Document into a tested, reviewed Python tool, with a human in the loop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Multi-Agent Coder contributors" }]
+keywords = [
+  "agents", "multi-agent", "llm", "code-generation", "human-in-the-loop",
+  "ollama", "openai", "anthropic", "gemini", "grok",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Code Generators",
+]
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "httpx>=0.27",
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "python-multipart>=0.0.9",
+  "pypdf>=4.0",
+  "python-docx>=1.1",
+  "ruff>=0.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+agentcoder = "agentcoder.cli:main"
+
+[project.urls]
+Documentation = "https://github.com/your-org/multi-agent-coder/tree/main/docs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentcoder"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore::DeprecationWarning:websockets.*",
+  "ignore:Using `httpx` with `starlette.testclient`",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["data", "output"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008"]

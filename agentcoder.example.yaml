@@ -1,0 +1,52 @@
+# Multi-Agent Coder: example configuration for an organisation.
+#
+# Copy to ./agentcoder.yaml (or set AGENTCODER_CONFIG=/path/to/file.yaml) and keep only what you
+# change. Everything else falls back to the built-in defaults (src/agentcoder/default_config.yaml).
+# Run `agentcoder init` for a file with every option.
+
+# The model every agent uses unless overridden below or chosen on the start screen.
+default_model:
+  provider: ollama
+  model: qwen2.5-coder:7b
+
+# A stronger model where it matters most.
+agent_models:
+  coder: { provider: anthropic, model: claude-sonnet-5-5 }
+  # reviewer: { provider: openai, model: gpt-5-mini }
+
+providers:
+  ollama:
+    base_url: http://localhost:11434        # or a shared GPU server
+  anthropic:
+    api_key_env: ANTHROPIC_API_KEY          # keys come from the environment or the UI, never this file
+  # Your company's LLM gateway (any OpenAI-compatible endpoint):
+  company_gateway:
+    type: openai_compatible
+    label: Company gateway
+    base_url: https://llm.example.internal/v1
+    api_key_env: COMPANY_LLM_KEY
+    models: [gpt-4o, llama-3.1-70b-instruct]
+
+workflow:
+  gates: [tester, reviewer, docstring_gate] # add your own gates here
+  max_fix_iterations: 2
+  require_plan_approval: true               # a lead reviews the plan before coding starts
+  require_merge_approval: true
+
+hitl:
+  mode: auto                                # ask only when the BRD leaves a decision open
+
+testing:
+  isolation: venv
+  timeout_seconds: 600
+
+review:
+  block_on: [blocker, major]
+
+# House rules for the agents: copy prompts from src/agentcoder/prompts/ and edit them.
+# prompts_dir: ./company-prompts
+
+custom_agents:
+  docstring_gate: examples/plugins/docstring_gate.py:DocstringGate
+
+output_dir: ./output
