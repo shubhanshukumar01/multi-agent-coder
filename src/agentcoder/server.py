@@ -11,6 +11,7 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Any
 
+import anyio
 import httpx
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile, WebSocket, WebSocketDisconnect
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
@@ -258,27 +259,28 @@ def create_app(config: ConfigStore | None = None) -> FastAPI:
         return FileResponse(archive, filename=f"{name}.zip", media_type="application/zip")
 
     # ------------------------------------------------------------------ live events
-    async def _pump(websocket: WebSocket, queue: asyncio.Queue) -> None:  # type: ignore[type-arg]
-        while True:
-            item = await queue.get()
-            if item is None:
-                return
-            await websocket.send_text(json.dumps(item, default=str))
-
-    async def _until_disconnect(websocket: WebSocket) -> None:
-        with contextlib.suppress(WebSocketDisconnect):
-            while True:
-                await websocket.receive_text()
-
     async def _serve(websocket: WebSocket, queue: asyncio.Queue) -> None:  # type: ignore[type-arg]
-        pump = asyncio.create_task(_pump(websocket, queue))
-        listen = asyncio.create_task(_until_disconnect(websocket))
-        try:
-            await asyncio.wait({pump, listen}, return_when=asyncio.FIRST_COMPLETED)
-        finally:
-            for task in (pump, listen):
-                task.cancel()
-            await asyncio.gather(pump, listen, return_exceptions=True)
+        """Forward bus events to the socket until either side is done.
+
+        Runs in an anyio task group (as Starlette does) so a server shutdown or test-client exit
+        cancels both loops cleanly instead of leaking asyncio cancellations.
+        """
+        async with anyio.create_task_group() as group:
+
+            async def pump() -> None:
+                with contextlib.suppress(WebSocketDisconnect, RuntimeError, OSError):
+                    while (item := await queue.get()) is not None:
+                        await websocket.send_text(json.dumps(item, default=str))
+                group.cancel_scope.cancel()
+
+            async def listen() -> None:
+                with contextlib.suppress(WebSocketDisconnect, RuntimeError, OSError):
+                    while True:
+                        await websocket.receive_text()
+                group.cancel_scope.cancel()
+
+            group.start_soon(pump)
+            group.start_soon(listen)
 
     @app.websocket("/api/runs/{run_id}/ws")
     async def run_events(websocket: WebSocket, run_id: str) -> None:
