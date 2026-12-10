@@ -20,10 +20,10 @@ Planning rules:
 
 Respond with JSON only, in exactly this shape:
 {
-  "package_name": "snake_case_package_name",
+  "package_name": "$package_hint",
   "architecture": "Short description of modules and how data flows between them",
   "tasks": [
-    {"id": "T1", "title": "…", "description": "What to build and key details", "files": ["pkg/core.py"], "acceptance": ["…"]}
+    {"id": "T1", "title": "…", "description": "What to build and key details", "files": ["$package_hint/core.py"], "acceptance": ["…"]}
   ],
   "test_strategy": "What the tests cover and how",
   "run_instructions": "Exact commands the end user runs"

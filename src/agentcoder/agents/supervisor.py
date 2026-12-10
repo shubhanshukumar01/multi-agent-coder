@@ -54,6 +54,21 @@ def package_name(value: str, fallback: str) -> str:
     return name[:40].rstrip("_")
 
 
+#: Folder names small models copy from examples instead of using the real package name.
+PLACEHOLDER_DIRS = {
+    "pkg", "package", "package_name", "<package_name>", "snake_case_package_name", "your_package",
+    "your_package_name", "my_package", "mypackage", "<pkg>", "{package_name}",
+}
+
+
+def fix_package_dir(path: str, pkg: str) -> str:
+    """Rewrite ``pkg/core.py``-style placeholder paths to the plan's real package folder."""
+    head, sep, rest = path.partition("/")
+    if sep and head.lower() in PLACEHOLDER_DIRS:
+        return f"{pkg}/{rest}"
+    return path
+
+
 @register_agent
 class SupervisorAgent(BaseAgent):
     name = "supervisor"
@@ -207,10 +222,12 @@ class SupervisorAgent(BaseAgent):
         state = ctx.state
         ctx.set_phase("planning")
         ctx.set_agent(self.name, "running", "Designing the implementation plan")
+        req = state.requirements or Requirements()
         system = ctx.prompt(
             "supervisor_plan",
             ui_guidelines=UI_GUIDELINES.get(state.options.ui, UI_GUIDELINES["none"]),
             max_tasks=ctx.settings.workflow.max_tasks,
+            package_hint=package_name("", state.options.project_name or req.project_name or state.display_name),
         )
         user = self._plan_context(ctx)
         if feedback:
@@ -232,10 +249,12 @@ class SupervisorAgent(BaseAgent):
         for index, raw in enumerate(data.get("tasks") or []):
             if not isinstance(raw, dict):
                 continue
-            task_id = re.sub(r"[^A-Za-z0-9_-]", "", str(raw.get("id") or "")) or f"T{index + 1}"
-            if any(t.id == task_id for t in tasks):
+            task_id = re.sub(r"[^A-Za-z0-9_-]", "", str(raw.get("id") or ""))
+            if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]{0,15}", task_id) or any(t.id == task_id for t in tasks):
                 task_id = f"T{index + 1}"
-            files = [ctx.workspace.normalize(f) for f in str_list(raw.get("files"))]
+                while any(t.id == task_id for t in tasks):
+                    task_id += "b"
+            files = [fix_package_dir(ctx.workspace.normalize(f), pkg) for f in str_list(raw.get("files"))]
             files = [f for f in files if f and not f.startswith("/") and ".." not in f and ":" not in f]
             tasks.append(Task(
                 id=task_id,

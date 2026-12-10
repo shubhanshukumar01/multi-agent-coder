@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from ..state import Task
 from ..workspace import WorkspaceError
 from .base import AgentContext, AgentResult, BaseAgent, register_agent
+from .supervisor import fix_package_dir
 
 FILE_BLOCK = re.compile(r"<file\s+path\s*=\s*[\"']([^\"']+)[\"']\s*>[ \t]*\r?\n?(.*?)</file\s*>", re.S | re.I)
 DELETE_BLOCK = re.compile(r"<delete\s+path\s*=\s*[\"']([^\"']+)[\"']\s*/?>", re.I)
@@ -78,7 +79,10 @@ class CoderAgent(BaseAgent):
             return AgentResult(status="failed", summary="The model did not produce any files")
 
         written = 0
+        package = ctx.state.plan.package_name if ctx.state.plan else ""
         for op in ops:
+            if package:
+                op.path = fix_package_dir(ctx.workspace.normalize(op.path), package)
             try:
                 if op.content is None:
                     changed = ctx.delete_file(op.path, agent=self.name, task_id=task.id)

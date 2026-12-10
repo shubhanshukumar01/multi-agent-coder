@@ -119,3 +119,23 @@ async def test_preflight_reports_missing_key(tmp_path):
     config = make_config(tmp_path, default_model={"provider": "openai", "model": "gpt-5"})
     with pytest.raises(ValueError, match="API key"):
         await RunManager(config).create(brd_filename="b.md", brd_bytes=CLEAR_BRD.encode(), options=RunOptions())
+
+
+def test_plan_parser_repairs_small_model_mistakes(tmp_path):
+    from agentcoder.agents.supervisor import SupervisorAgent
+
+    class Ctx:  # just enough context for _parse_plan
+        state = type("S", (), {"requirements": None, "display_name": "Sales summary"})()
+        settings = make_config(tmp_path).settings
+        workspace = __import__("agentcoder.workspace", fromlist=["Workspace"]).Workspace(tmp_path / "ws")
+
+    plan = SupervisorAgent()._parse_plan({
+        "package_name": "sales_summary",
+        "tasks": [
+            {"id": "T1", "title": "Core", "files": ["pkg/core.py", "pkg/__init__.py"]},
+            {"id": "-2", "title": "More", "files": ["pkg/core.py"]},
+            {"id": "T1", "title": "Duplicate id", "files": ["tests/test_core.py"]},
+        ],
+    }, Ctx())
+    assert [t.id for t in plan.tasks] == ["T1", "T2", "T3"]
+    assert plan.tasks[0].files == ["sales_summary/core.py", "sales_summary/__init__.py"]

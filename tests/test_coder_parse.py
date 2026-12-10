@@ -26,3 +26,12 @@ def test_nothing_to_parse():
     ops, note = parse_file_blocks("I could not do it.")
     assert ops == []
     assert note == "I could not do it."
+
+
+def test_placeholder_package_dirs_are_rewritten():
+    from agentcoder.agents.supervisor import fix_package_dir
+
+    assert fix_package_dir("pkg/core.py", "sales_summary") == "sales_summary/core.py"
+    assert fix_package_dir("<package_name>/cli.py", "sales_summary") == "sales_summary/cli.py"
+    assert fix_package_dir("tests/test_core.py", "sales_summary") == "tests/test_core.py"
+    assert fix_package_dir("README.md", "sales_summary") == "README.md"
