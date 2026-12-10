@@ -74,6 +74,7 @@ async def test_hitl_never_and_requested_changes(tmp_path):
     assert kinds == ["merge_approval", "merge_approval"]  # no questions, two reviews by the human
     assert state.requirements.assumptions  # the open point became a recorded assumption
     assert "Changelog" in run.workspace.read("README.md")
+    assert "README.md" in [f.path for f in state.relevant_files["FIX2"]]  # "the README" in the feedback is found
     assert run.workspace.exists("app.py")  # the requested Streamlit interface
     assert state.iteration == 2
 

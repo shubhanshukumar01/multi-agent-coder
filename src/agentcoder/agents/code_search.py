@@ -41,6 +41,11 @@ def paths_in(text: str, ctx: AgentContext) -> list[str]:
         path = ctx.workspace.normalize(path)
         if ctx.workspace.exists(path) and path not in found:
             found.append(path)
+    # Files people name without an extension ("add a changelog to the README").
+    for name in ("README.md", "requirements.txt", "app.py"):
+        stem = name.split(".")[0].lower()
+        if name not in found and ctx.workspace.exists(name) and re.search(rf"\b{stem}\b", (text or "").lower()):
+            found.append(name)
     return found
 
 
